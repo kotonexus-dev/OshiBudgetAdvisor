@@ -10,6 +10,10 @@
 - 推し活用に別口座（例：GMO あおぞら銀行のサンドボックス口座など）を管理している人
 - 家計簿や複雑なアプリではなく、LINE だけで完結したい人
 
+## アーキテクチャ
+
+![alt text](oshi-budget-advisor-3.png)
+
 ## 主な機能
 
 1. **基本機能**
@@ -29,7 +33,16 @@
    - EventBridge による定期自動振替（スケジューラー対応）
 
 4. **通知機能**
+
    - 予算オーバーのときに自動で LINE 通知（CloudWatch + EventBridge）
+
+5. **リッチメニュー**
+   - よく使うコマンドをリッチメニューに登録
+
+## 実際の Line Bot 画面
+
+![alt text](oshi-budget-advisor-1.png)
+![alt text](oshi-budget-advisor-2.png)
 
 ## 技術スタック
 
