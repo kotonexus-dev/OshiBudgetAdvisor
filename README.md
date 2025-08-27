@@ -12,7 +12,7 @@
 
 ## アーキテクチャ
 
-![alt text](oshi-budget-advisor-3.png)
+![alt text](images/oshi-budget-advisor-3.png)
 
 ## 主な機能
 
@@ -41,8 +41,8 @@
 
 ## 実際の Line Bot 画面
 
-![alt text](oshi-budget-advisor-1.png)
-![alt text](oshi-budget-advisor-2.png)
+![alt text](images/oshi-budget-advisor-1.png)
+![alt text](images/oshi-budget-advisor-2.png)
 
 ## 技術スタック
 
